@@ -89,7 +89,7 @@
   etf_proxies:
     - "159915.SZ"
     
-- name: 创业板50
+- name: 创业50
   code: "SZ399673"
   djeva_code: "SZ399673"
   class: "CN_CSI"
