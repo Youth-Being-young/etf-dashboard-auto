@@ -89,14 +89,6 @@
   etf_proxies:
     - "159915.SZ"
     
-- name: 创业50
-  code: "SZ399673"
-  djeva_code: "SZ399673"
-  class: "CN_CSI"
-  price_symbol: "sz399673"
-  etf_proxies:
-    - "159949.SZ"
-
 - name: 科创50
   code: "SH000688"
   djeva_code: "SH000688"
